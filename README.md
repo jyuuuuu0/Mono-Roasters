@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/banner.svg" alt="MONO Roasters" width="100%" />
-</p>
+<img width="1280" height="420" alt="banner" src="https://github.com/user-attachments/assets/282b04d0-b1d8-4a4e-93a5-4b10ad229677" /><p align="center">
 
 <h3 align="center">덜어낼수록, 맛은 선명해집니다.</h3>
 
